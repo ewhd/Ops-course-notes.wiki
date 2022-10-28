@@ -1,7 +1,7 @@
 Welcome to the Ops-course-notes wiki!
 
 
-[link to testfile.md](./tesfile.md)
+[link to testfile.md](./testfile.md)
 
 () parentheses
 <> angled brackets
